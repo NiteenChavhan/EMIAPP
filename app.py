@@ -11,4 +11,8 @@ d=40
 print(d)
 
 e=50
+<<<<<<< HEAD
 print(e)
+=======
+print(e)
+>>>>>>> parent of 4227189 (Update admin Feature)
