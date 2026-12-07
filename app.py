@@ -12,8 +12,3 @@ print(d)
 
 e=50
 print(e)
-
-f=60
-print(f)
-g=70
-print(g)
